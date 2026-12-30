@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @joakimil
-- 👀 I’m interested in learning
-- 🌱 I’m currently learning Python
+- 👀 I’m interested in learning about AI
+- 🌱 I’m currently deploying AI sofware factories on small scale.
 - 💞️ I’m looking to collaborate on learning
-- 📫 How to reach me: You dont..
+- 📫 Private
 
 <!---
 joakimil/joakimil is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
